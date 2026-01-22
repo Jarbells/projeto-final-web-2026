@@ -1,0 +1,83 @@
+.main-wrapper {
+    display: flex;
+    min-height: 100vh;
+    /* tirei a cor de fundo daqui para mostrar o seu azul original */
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.3s ease;
+    width: 100%;
+}
+
+/* barra de cima */
+.topbar {
+    height: 60px;
+    background-color: #fff; /* fundo branco apenas na barra superior */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #2c3e50;
+}
+
+.topbar-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.topbar-nav button {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: #555;
+    cursor: pointer;
+    transition: color 0.2s;
+    font-weight: 500;
+}
+
+.topbar-nav button:hover {
+    color: #007bff;
+}
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    color: #dc3545 !important;
+}
+
+.btn-logout:hover {
+    color: #a71d2a !important;
+}
+
+/* container das páginas */
+.page-container {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
