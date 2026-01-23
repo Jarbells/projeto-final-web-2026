@@ -1,0 +1,36 @@
+.pagina-lancar-trabalho {
+  padding: 20px;
+}
+
+.form-trabalho {
+  max-width: 900px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.botoes-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}

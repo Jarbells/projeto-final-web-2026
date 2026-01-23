@@ -12,8 +12,10 @@ import Dashboard from '../pages/Dashboard/Dashboard';
 import CadastroAluno from '../pages/CadastroAluno/CadastroAluno';
 import CadastroProfessores from "../pages/CadastroProfessores/CadastroProfessores";
 import CadastroDisciplina from '../pages/CadastroDisciplina/CadastroDisciplina';
-import CadastroTurma from '../pages/CadastroTurma/CadastroTurma'; // Import novo
+import CadastroTurma from '../pages/CadastroTurma/CadastroTurma'; 
 import CadastroPeriodoLetivo from '../pages/CadastroPeriodoLetivo/CadastroPeriodoLetivo';
+import TrabalhoAvaliativo from '../pages/TrabalhoAvaliativo/TrabalhoAvaliativo';
+import LancarTrabalho from '../pages/LancarTrabalho/LancarTrabalho';
 
 
 import RelatorioAlunos from '../pages/Relatorios/RelatorioAlunos';
@@ -73,12 +75,16 @@ export default function AppRoutes() {
 
             {/* outros */}
             <Route path="cadastro-periodo-letivo" element={<CadastroPeriodoLetivo />} />
+            <Route path="trabalho-avaliativo" element={<TrabalhoAvaliativo />} />
+            <Route path="lancar-trabalho" element={<LancarTrabalho />} />
             
             <Route path="inicio" element={<Inicio />} />
             <Route path="sobre" element={<Sobre />} />
             <Route path="contato" element={<Contato />} />
 
            <Route path="*" element={<div style={{ padding: 20 }}>Página não encontrada</div>} />
+
+
         </Route>
       </Route>
     </Routes>

@@ -59,6 +59,7 @@ export default function Sidebar({ isOpen, setIsOpen }){
           <li><button className="button-sidebar" onClick={()=>navigate('/cadastro-disciplina')}><FiDatabase/> Cadastro Disciplina</button></li>
           <li><button className="button-sidebar" onClick={()=>navigate('/cadastro-turma')}><FiDatabase/> Cadastro Turma</button></li>
           <li><button className="button-sidebar" onClick={()=>navigate('/cadastro-periodo-letivo')}><FiDatabase/> Cadastro Período</button></li>
+          <li><button className="button-sidebar" onClick={()=>navigate('/trabalho-avaliativo')}><FiDatabase/> Trabalhos Avaliativos</button></li>
           
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', margin: '10px 0' }}></div>
 

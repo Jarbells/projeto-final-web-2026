@@ -1,0 +1,124 @@
+.pagina-trabalhos {
+  padding: 20px;
+}
+
+/* Topo */
+.topo-trabalhos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.acoes-topo {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primario {
+  background-color: #00a3cc;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: #00a3cc;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #00a3cc;
+  cursor: pointer;
+}
+
+/* Filtros */
+.filtros-trabalhos {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filtros-trabalhos select {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* Cards resumo */
+.cards-resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card-resumo {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card-resumo span {
+  display: block;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.card-resumo strong {
+  font-size: 26px;
+}
+
+/* Lista */
+.lista-trabalhos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.trabalho-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.trabalho-info h4 {
+  margin: 0;
+}
+
+.trabalho-info p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Status */
+.trabalho-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.trabalho-status.ativo {
+  background-color: #1faa59;
+}
+
+.trabalho-status.encerrado {
+  background-color: #d64545;
+}
+
+/* Ações */
+.trabalho-acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.trabalho-acoes button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
